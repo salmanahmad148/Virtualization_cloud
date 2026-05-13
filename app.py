@@ -26,5 +26,4 @@ class Handler(BaseHTTPRequestHandler):
 
 print("GKE App starting on port 8090...")
 server = HTTPServer(('0.0.0.0', 8090), Handler)
-print("Container Running!")
 server.serve_forever()
